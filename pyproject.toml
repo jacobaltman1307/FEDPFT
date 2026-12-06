@@ -1,0 +1,21 @@
+[project]
+name = "medicaltest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "einops>=0.8.2",
+    "polars>=2.2.0",
+    "scikit-learn>=1.9.1",
+    "torch>=2.14.1",
+    "transformers<5",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130" }]
