@@ -8,5 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+#files
 *.zip
 *.npz
+*.pt
+*.pth
+Dataset/
