@@ -3,6 +3,23 @@ A reimplementation of Parametric Feature Transfer: One-shot Federated Learning w
 
 Used mini-batching on my RTX 4070 (12GB)
 
+
+To Run:
+uv run client_embedding (This is to make the embeddings for the clients, makes embeddings and GMM files)
+uv run test_embedding (Embeedded testing data)
+uv run server or uv run K_sweep
+
+It makes a clientinfo directory to put the k_sweep results and client files
+Needs the data (train.csv , test.csv) in Dataset/covid_variants
+
+
+Limitations:
+Low ceiling, The oracle baseline only hit a 52% accuracy with mean pooling. It likely loses some of the nuance in the mutations
+Requires a high K to achieve a close result. Which could result in a breakdown of performance if certain mutations are rare in a lab.
+Only tested 1 seed, and a fixed client class subset.
+No privacy testing .
+
+
 Global Class Counts & Label Distribution
 Total samples: 64168
   Class 0:  7700 (0.1200)
